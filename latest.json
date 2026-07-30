@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "product": "ZyJSON",
+  "version": "1.0.0",
+  "build": "2607291817",
+  "displayVersion": "Version 1.0.0 (2607291817)",
+  "tag": "v1.0.0",
+  "releaseTitle": "ZyJSON 1.0.0 (2607291817)",
+  "website": "https://zyjson.zyravo.store",
+  "supportEmail": "support@zyravo.store",
+  "feedbackEmail": "feedback@zyravo.store",
+  "issuesUrl": "https://github.com/zyravo-store/zyjson/issues",
+  "wikiUrl": "https://github.com/zyravo-store/zyjson/wiki",
+  "releaseUrl": "https://github.com/zyravo-store/zyjson/releases/tag/v1.0.0",
+  "updates": {
+    "en": [
+      "Initial stable release of ZyJSON."
+    ],
+    "zh-CN": [
+      "ZyJSON 首个稳定版本。"
+    ]
+  },
+  "features": {
+    "en": [
+      "Format, minify, validate, and inspect JSON documents.",
+      "Compare JSON values and review structured differences.",
+      "Convert JSON into useful developer-oriented formats."
+    ],
+    "zh-CN": [
+      "格式化、压缩、校验和查看 JSON 文档。",
+      "比较 JSON 内容并查看结构化差异。",
+      "将 JSON 转换为常用开发格式。"
+    ]
+  },
+  "packages": {
+    "chrome": {
+      "file": "zyjson-chrome-1.0.0.zip",
+      "url": "https://github.com/zyravo-store/zyjson/releases/download/v1.0.0/zyjson-chrome-1.0.0.zip"
+    },
+    "edge": {
+      "file": "zyjson-edge-1.0.0.zip",
+      "url": "https://github.com/zyravo-store/zyjson/releases/download/v1.0.0/zyjson-edge-1.0.0.zip"
+    },
+    "firefox": {
+      "file": "zyjson-firefox-1.0.0.zip",
+      "url": "https://github.com/zyravo-store/zyjson/releases/download/v1.0.0/zyjson-firefox-1.0.0.zip"
+    },
+    "windows": {
+      "file": "zyjson-windows-1.0.0.zip",
+      "url": "https://github.com/zyravo-store/zyjson/releases/download/v1.0.0/zyjson-windows-1.0.0.zip"
+    },
+    "linux": {
+      "file": "zyjson-linux-1.0.0.zip",
+      "url": "https://github.com/zyravo-store/zyjson/releases/download/v1.0.0/zyjson-linux-1.0.0.zip"
+    },
+    "macos-pkg": {
+      "file": "zyjson-macos-1.0.0.pkg",
+      "url": "https://github.com/zyravo-store/zyjson/releases/download/v1.0.0/zyjson-macos-1.0.0.pkg"
+    },
+    "macos-dmg": {
+      "file": "zyjson-macos-1.0.0.dmg",
+      "url": "https://github.com/zyravo-store/zyjson/releases/download/v1.0.0/zyjson-macos-1.0.0.dmg"
+    },
+    "checksums": {
+      "file": "zyjson-1.0.0-sha256.txt",
+      "url": "https://github.com/zyravo-store/zyjson/releases/download/v1.0.0/zyjson-1.0.0-sha256.txt"
+    }
+  }
+}
