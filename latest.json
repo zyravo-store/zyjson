@@ -1,23 +1,29 @@
 {
   "schemaVersion": 1,
   "product": "ZyJSON",
-  "version": "1.0.0",
-  "build": "2607291817",
-  "displayVersion": "Version 1.0.0 (2607291817)",
-  "tag": "v1.0.0",
-  "releaseTitle": "ZyJSON 1.0.0 (2607291817)",
+  "version": "1.0.2",
+  "build": "2610110905",
+  "displayVersion": "Version 1.0.2 (2610110905)",
+  "tag": "v1.0.2",
+  "releaseTitle": "ZyJSON 1.0.2 (2610110905)",
   "website": "https://zyjson.zyravo.store",
   "supportEmail": "support@zyravo.store",
   "feedbackEmail": "feedback@zyravo.store",
   "issuesUrl": "https://github.com/zyravo-store/zyjson/issues",
   "wikiUrl": "https://github.com/zyravo-store/zyjson/wiki",
-  "releaseUrl": "https://github.com/zyravo-store/zyjson/releases/tag/v1.0.0",
+  "releaseUrl": "https://github.com/zyravo-store/zyjson/releases/tag/v1.0.2",
   "updates": {
     "en": [
-      "Initial stable release of ZyJSON."
+      "Privacy-safe image previews now require an explicit click before remote images are loaded.",
+      "Manual update checks verify stable public release metadata and never install files automatically.",
+      "Release downloads fail closed when metadata or a platform asset cannot be verified.",
+      "Phone layouts support safe areas, dynamic viewport height, and 48-pixel coarse-pointer targets."
     ],
     "zh-CN": [
-      "ZyJSON 首个稳定版本。"
+      "远程图片预览改为用户明确点击后才加载，避免查看 JSON 时自动发起请求。",
+      "手动更新检查会验证稳定版公开元数据，且绝不会自动安装文件。",
+      "发布元数据或指定平台安装包无法验证时，下载入口会安全关闭。",
+      "手机布局支持安全区、动态视口高度和粗指针下 48 像素触控目标。"
     ]
   },
   "features": {
@@ -34,36 +40,36 @@
   },
   "packages": {
     "chrome": {
-      "file": "zyjson-chrome-1.0.0.zip",
-      "url": "https://github.com/zyravo-store/zyjson/releases/download/v1.0.0/zyjson-chrome-1.0.0.zip"
+      "file": "zyjson-chrome-1.0.2.zip",
+      "url": "https://github.com/zyravo-store/zyjson/releases/download/v1.0.2/zyjson-chrome-1.0.2.zip"
     },
     "edge": {
-      "file": "zyjson-edge-1.0.0.zip",
-      "url": "https://github.com/zyravo-store/zyjson/releases/download/v1.0.0/zyjson-edge-1.0.0.zip"
+      "file": "zyjson-edge-1.0.2.zip",
+      "url": "https://github.com/zyravo-store/zyjson/releases/download/v1.0.2/zyjson-edge-1.0.2.zip"
     },
     "firefox": {
-      "file": "zyjson-firefox-1.0.0.zip",
-      "url": "https://github.com/zyravo-store/zyjson/releases/download/v1.0.0/zyjson-firefox-1.0.0.zip"
+      "file": "zyjson-firefox-1.0.2.zip",
+      "url": "https://github.com/zyravo-store/zyjson/releases/download/v1.0.2/zyjson-firefox-1.0.2.zip"
     },
     "windows": {
-      "file": "zyjson-windows-1.0.0.zip",
-      "url": "https://github.com/zyravo-store/zyjson/releases/download/v1.0.0/zyjson-windows-1.0.0.zip"
+      "file": "zyjson-windows-1.0.2.zip",
+      "url": "https://github.com/zyravo-store/zyjson/releases/download/v1.0.2/zyjson-windows-1.0.2.zip"
     },
     "linux": {
-      "file": "zyjson-linux-1.0.0.zip",
-      "url": "https://github.com/zyravo-store/zyjson/releases/download/v1.0.0/zyjson-linux-1.0.0.zip"
+      "file": "zyjson-linux-1.0.2.zip",
+      "url": "https://github.com/zyravo-store/zyjson/releases/download/v1.0.2/zyjson-linux-1.0.2.zip"
     },
     "macos-pkg": {
-      "file": "zyjson-macos-1.0.0.pkg",
-      "url": "https://github.com/zyravo-store/zyjson/releases/download/v1.0.0/zyjson-macos-1.0.0.pkg"
+      "file": "zyjson-macos-1.0.2.pkg",
+      "url": "https://github.com/zyravo-store/zyjson/releases/download/v1.0.2/zyjson-macos-1.0.2.pkg"
     },
     "macos-dmg": {
-      "file": "zyjson-macos-1.0.0.dmg",
-      "url": "https://github.com/zyravo-store/zyjson/releases/download/v1.0.0/zyjson-macos-1.0.0.dmg"
+      "file": "zyjson-macos-1.0.2.dmg",
+      "url": "https://github.com/zyravo-store/zyjson/releases/download/v1.0.2/zyjson-macos-1.0.2.dmg"
     },
     "checksums": {
-      "file": "zyjson-1.0.0-sha256.txt",
-      "url": "https://github.com/zyravo-store/zyjson/releases/download/v1.0.0/zyjson-1.0.0-sha256.txt"
+      "file": "zyjson-1.0.2-sha256.txt",
+      "url": "https://github.com/zyravo-store/zyjson/releases/download/v1.0.2/zyjson-1.0.2-sha256.txt"
     }
   }
 }
